@@ -76,6 +76,7 @@ Tools for discovering, installing, and managing MCP servers.
 - [Apple Notes MCP](https://github.com/sirmews/apple-notes-mcp) - Apple Notes integration
 - [Google Drive MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive) - Google Drive file access
 - [Memory MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Persistent memory across conversations
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Filesystem
 
